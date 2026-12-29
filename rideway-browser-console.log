@@ -1,0 +1,28 @@
+[test +271ms] Chromium navigation start
+[test +437ms] DOM content loaded
+[browser +783ms log] Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+[browser +964ms log] OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL
+[browser +1495ms log] [RIDEWAY_STARTUP] 802ms | _ready entered | FPS=1
+[browser +1504ms log] [RIDEWAY_STARTUP] 805ms | RoadPath created | FPS=1
+[browser +1504ms log] [RIDEWAY_STARTUP] 806ms | Building environment | FPS=1
+[browser +1527ms log] [RIDEWAY_STARTUP] 824ms | Environment built | FPS=1
+[browser +1527ms log] [RIDEWAY_STARTUP] 828ms | Building motorcycle | FPS=1
+[browser +1589ms log] [RIDEWAY_STARTUP] 894ms | Motorcycle built | FPS=1
+[browser +1590ms log] [RIDEWAY_STARTUP] 898ms | Camera active | FPS=1
+[browser +1593ms log] [RIDEWAY_STARTUP] 902ms | Building HUD | FPS=1
+[browser +1654ms log] [RIDEWAY_STARTUP] 964ms | HUD built | FPS=1
+[browser +1658ms log] [RIDEWAY_STARTUP] 967ms | Generating first road and terrain chunk | FPS=1
+[browser +1809ms log] [RIDEWAY_STARTUP] 1119ms | READY — base chunk visible; remaining chunks queued | FPS=1
+[browser +2557ms log] [RIDEWAY_STARTUP] 1863ms | Streaming startup chunk -2 (6 remaining) | FPS=1
+[browser +5066ms log] [RIDEWAY_STARTUP] 4376ms | Streaming startup chunk -1 (5 remaining) | FPS=2
+[browser +6969ms log] [RIDEWAY_STARTUP] 6280ms | Streaming startup chunk 1 (4 remaining) | FPS=1
+[browser +9214ms log] [RIDEWAY_STARTUP] 8522ms | Streaming startup chunk 2 (3 remaining) | FPS=1
+[test +12441ms] 12-second startup observation complete
+[browser +12530ms log] [RIDEWAY_STARTUP] 11836ms | Streaming startup chunk 3 (2 remaining) | FPS=1
+[browser +17934ms log] [RIDEWAY_STARTUP] 17244ms | Streaming startup chunk 4 (1 remaining) | FPS=1
+[browser +21469ms log] [RIDEWAY_STARTUP] 20774ms | Streaming startup chunk 5 (0 remaining) | FPS=1
+[browser +21571ms log] [RIDEWAY_STARTUP] 20881ms | READY — all initial chunks streamed | FPS=1
+[screenshot] saved rideway-chromium-menu.png
+[test +28524ms] Menu screenshot complete; clicking START RIDE at center
+[test +40356ms] 10-second gameplay observation complete
+[screenshot] saved rideway-chromium-gameplay.png
